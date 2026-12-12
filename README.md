@@ -9,10 +9,13 @@ DocuMind AI transforms unstructured PDF documents into searchable, citation-back
 ## Product Showcase
 
 ### 1. Platform Launch Overview
-https://github.com/user-attachments/assets/fb8bc07e-c185-4e03-a6f8-9814412f5277
+
+https://github.com/user-attachments/assets/fb23e8de-44b9-4c0e-b2a7-2dc06a071219
 
 ### 2. Multi-Field Capabilities & Architecture Tour
-https://github.com/user-attachments/assets/e038719c-0c9c-419c-a6af-ffba19b4a237
+
+https://github.com/user-attachments/assets/47dce423-3e0f-40e1-afc0-d3e5cccd9c51
+
 
 ---
 
