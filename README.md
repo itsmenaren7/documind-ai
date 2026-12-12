@@ -1,5 +1,4 @@
 
-https://github.com/user-attachments/assets/9c45e005-522d-47eb-becd-4e39ba249800
 # DocuMind AI
 
 **Intelligent Document Understanding, Grounded RAG Research & Report Platform**
