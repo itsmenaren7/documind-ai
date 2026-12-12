@@ -1,3 +1,5 @@
+
+https://github.com/user-attachments/assets/9c45e005-522d-47eb-becd-4e39ba249800
 # DocuMind AI
 
 **Intelligent Document Understanding, Grounded RAG Research & Report Platform**
@@ -10,11 +12,19 @@ DocuMind AI transforms unstructured PDF documents into searchable, citation-back
 
 ### 1. Platform Launch Overview
 
-https://github.com/user-attachments/assets/fb23e8de-44b9-4c0e-b2a7-2dc06a071219
+https://github.com/user-attachments/assets/120a8536-6fb5-4553-8f9b-a2cf2d16b481
+
+
 
 ### 2. Multi-Field Capabilities & Architecture Tour
 
-https://github.com/user-attachments/assets/47dce423-3e0f-40e1-afc0-d3e5cccd9c51
+
+https://github.com/user-attachments/assets/59b9475e-b544-4036-add3-874f1b1dc984
+
+
+
+
+
 
 
 ---
