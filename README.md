@@ -6,6 +6,16 @@ DocuMind AI transforms unstructured PDF documents into searchable, citation-back
 
 ---
 
+## Product Showcase
+
+### 1. Platform Launch Overview
+https://github.com/user-attachments/assets/fb8bc07e-c185-4e03-a6f8-9814412f5277
+
+### 2. Multi-Field Capabilities & Architecture Tour
+https://github.com/user-attachments/assets/e038719c-0c9c-419c-a6af-ffba19b4a237
+
+---
+
 ## Problem Statement
 
 Researchers, engineers, and analysts frequently work across dense multi-page PDFs (technical specs, policies, contracts, papers) where keyword search misses semantic meaning and generic chatbots hallucinate claims without verifiable sources. DocuMind AI enforces retrieval-first grounding, explicit source attribution (`document_name`, `page_number`, `excerpt`), cross-document comparison, and prompt-injection isolation.
